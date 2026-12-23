@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Giải nén (WEIRDSTORE): hộp nén có khóa kéo, mũi tên bung lên -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mũi tên bung lên: file thoát ra khỏi hộp -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,19 L66,32 L58.5,32 L58.5,40 L49.5,40 L49.5,32 L42,32 Z"/>
+    <!-- Nắp hộp (hé mở) -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M30,41 L78,41 Q80,41 80,43 L80,49 Q80,51 78,51 L30,51 Q28,51 28,49 L28,43 Q28,41 30,41 Z"/>
+    <!-- Thân hộp -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M33,53 L75,53 L75,82 Q75,86 71,86 L37,86 Q33,86 33,82 Z"/>
+    <!-- Khóa kéo -->
+    <path android:fillColor="#00000000" android:pathData="M51,53 h6 v4 h-6 z M51,61 h6 v4 h-6 z M51,69 h6 v4 h-6 z"/>
+    <path android:fillColor="#00000000" android:pathData="M49,75 h10 v7 q0,2 -2,2 h-6 q-2,0 -2,-2 z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M52,77 h4 v4 h-4 z"/>
+</vector>

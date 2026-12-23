@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.GiaiNen" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF17100F</item>
+        <item name="android:statusBarColor">#FF17100F</item>
+        <item name="android:navigationBarColor">#FF17100F</item>
+    </style>
+</resources>

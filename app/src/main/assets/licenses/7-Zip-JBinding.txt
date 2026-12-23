@@ -1,0 +1,10 @@
+App "Giải nén" (WEIRDSTORE) dùng thư viện:
+
+7-Zip-JBinding-4Android 16.02-2.03.1 (com.sorrowblue.sevenzipjbinding)
+  - 7-Zip-JBinding: Copyright (C) Boris Brodski – https://sevenzipjbind.sourceforge.net/
+  - 7-Zip / p7zip: Copyright (C) Igor Pavlov – https://www.7-zip.org/
+  - Bản Android: Fredrik Claesson (omicronapps), SorrowBlue – https://github.com/SorrowBlue/7-Zip-JBinding-4Android
+  Giấy phép: GNU Lesser General Public License v2.1 (LGPL-2.1) – https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+  Mã giải nén RAR theo giấy phép unRAR: chỉ được dùng để giải nén, không được dùng để tạo lại thuật toán nén RAR.
+
+App chỉ gọi thư viện, không sửa mã nguồn thư viện. Mã nguồn thư viện có tại các địa chỉ trên.
